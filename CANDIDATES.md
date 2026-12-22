@@ -1,56 +1,58 @@
-# Kandidat Mosquito
+# Kandidat baris nyamuk jam 3 pagi
 
-Rubrik, tiap dimensi skala 1-5:
+Syarat keras tiap kandidat: satu baris Inggris, maks 100 karakter, ada
+waktu jam 3 pagi, ada tempat spesifik di kamar tidur, ada spot gigitan
+eksplisit. Kandidat yang gagal satu syarat langsung gugur sebelum dinilai.
 
-- F, format: satu baris maksimal 100 karakter, menyebut waktu, tempat di
-  kamar, dan spot gigitan di badan.
-- O, originality: premis hanya berlaku malam ini, bukan template nyamuk umum.
-- S, specificity: waktu, tempat, dan gigitan konkret.
-- L, laugh: ada kejutan atau belokan yang memancing tawa.
-- V, voice: nyamuk terdengar smug, ketahuan tapi tidak peduli.
+Rubrik, tiap aspek 0-5, total maks 20:
 
-| # | Sudut | Kandidat | F | O | S | L | V | Total |
-|---|---|---|---:|---:|---:|---:|---:|---:|
-| 1 | Kipas mati malam ini | Your fan died at 3:14 a.m., so from the curtain I bit your left ankle. Thanks for that. | 5 | 5 | 5 | 4 | 5 | 24 |
-| 2 | Satu kaus kaki lepas | 3:17 a.m., one sock off by the bed, so I bit your right ankle. Embarrassingly easy. | 5 | 4 | 5 | 4 | 5 | 23 |
-| 3 | Cahaya ponsel membocorkan target | Your phone lit the nightstand at 3:06 a.m., so I bit your knuckle. Generous of you. | 5 | 4 | 5 | 4 | 4 | 22 |
-| 4 | Ulasan hotel bintang lima | 3:19 a.m., I upgraded from your lampshade to your elbow crease. Five stars. | 5 | 3 | 5 | 4 | 5 | 22 |
-| 5 | Penikmat yang menolak pilihan umum | At 3:22 a.m., from your nightstand, I chose your knuckle. The ankle was too obvious. | 5 | 3 | 5 | 4 | 5 | 22 |
-| 6 | Korban menyalahkan mimpi | 3:11 a.m., inside your pillowcase, I bit your earlobe. You blamed the dream. | 5 | 4 | 5 | 4 | 4 | 22 |
-| 7 | Jari kaki menyerah | One toe escaped your blanket at 3:08 a.m. From the rug, I accepted its surrender. | 4 | 5 | 5 | 5 | 4 | 23 |
-| 8 | Sewa sudut plafon jatuh tempo | 3:07 a.m., I left your ceiling corner and bit your right earlobe. Rent was due. | 5 | 3 | 5 | 3 | 4 | 20 |
-| 9 | Undangan resmi dari pergelangan kaki | 3:13 a.m., from your laundry chair, your left ankle sent a formal invitation. | 4 | 3 | 5 | 3 | 4 | 19 |
-| 10 | Kaus kaki jadi pengawal | 3:02 a.m., behind your headboard, I bit your wrist. Your ankles had sock bodyguards. | 5 | 5 | 5 | 4 | 4 | 23 |
-| 11 | Masuk tanpa mengetuk | At 3:16 a.m., under your fitted sheet, I bit your calf. I never knock. | 5 | 3 | 5 | 3 | 5 | 21 |
-| 12 | Sisi dingin bantal | 3:04 a.m., from the cold side of your pillow, I bit your eyelid. Bold of me. | 5 | 4 | 5 | 3 | 5 | 22 |
-| 13 | Jendela dibuka sedikit | You cracked the window at 3:21 a.m. From the sill, I bit your shoulder blade. | 5 | 4 | 5 | 2 | 3 | 19 |
-| 14 | Mengikuti kabel charger | 3:09 a.m., I followed your charger cable across the desk and bit your thumb. | 5 | 4 | 5 | 3 | 3 | 20 |
-| 15 | Pintu lemari berderit | At 3:13 a.m. your closet door creaked, so from its shadow I bit your heel. | 5 | 4 | 5 | 3 | 3 | 20 |
-| 16 | Gelas air sebagai pengalih | 3:18 a.m., beside your water glass, I bit your lip. Hydration was never the plan. | 5 | 4 | 4 | 4 | 5 | 22 |
-| 17 | Selimut ditendang, sebab-akibat | You kicked the blanket onto the bedroom floor at 3:05 a.m. I bit your shin. Cause and effect. | 5 | 4 | 5 | 4 | 4 | 22 |
-| 18 | Ayunan kipas membuka celah | 3:12 a.m., your fan swung left, I swung in from the dresser and bit your neck. | 5 | 5 | 5 | 4 | 4 | 23 |
-| 19 | Pajak snooze alarm | You snoozed the alarm at 3:10 a.m. From the headboard, I bit your forearm. Snooze tax. | 5 | 4 | 5 | 4 | 5 | 23 |
-| 20 | Kucing penjaga pergi | Your cat left the bed at 3:15 a.m., so from the footboard I bit your big toe. | 5 | 5 | 5 | 4 | 3 | 22 |
-| 21 | Pasangan merebut selimut | 3:03 a.m., your partner stole the blanket, so from the mattress edge I bit your hip. | 5 | 5 | 5 | 3 | 3 | 21 |
-| 22 | AC klik mati | At 3:20 a.m. the AC clicked off. From the vent, I bit the back of your knee. | 5 | 4 | 5 | 3 | 3 | 20 |
-| 23 | Tertidur di bawah buku | 3:01 a.m., you fell asleep under a book by the lamp, so I bit your collarbone. | 5 | 4 | 5 | 3 | 3 | 20 |
-| 24 | Earbud jatuh, telinga terbuka | One earbud fell on the pillow at 3:23 a.m. I bit that ear. It was already open. | 5 | 5 | 5 | 4 | 4 | 23 |
-| 25 | Laci kaus kaki terbuka | 3:24 a.m., from your open sock drawer, I bit your ankle. Ironic, I know. | 5 | 3 | 5 | 3 | 4 | 20 |
-| 26 | Menunggu di cermin | At 3:25 a.m. I waited on your mirror, then bit your cheek. You look tired, by the way. | 5 | 3 | 5 | 4 | 5 | 22 |
-| 27 | Kamuflase tanaman kamar | 3:26 a.m., hiding in your bedroom plant, I bit your index finger. Great camouflage. | 5 | 3 | 5 | 3 | 4 | 20 |
-| 28 | Celah gorden menyala | Your curtain gap glowed at 3:27 a.m. I slipped through and bit your lower back. | 5 | 3 | 5 | 2 | 3 | 18 |
-| 29 | Sepatu di dekat pintu, Achilles | 3:28 a.m., I rested on your shoes by the door, then bit your Achilles. Poetic. | 5 | 4 | 5 | 4 | 4 | 22 |
-| 30 | Kipas plafon berhenti | At 3:29 a.m. the ceiling fan stopped. From its blade, I bit your scalp. Perfect timing. | 5 | 4 | 5 | 3 | 5 | 22 |
+- **O — Originality:** sudut yang belum jadi klise nyamuk (buffet, alarm,
+  vampir generik kena potong).
+- **S — Specificity:** jam, sudut kamar, dan bagian tubuh yang konkret,
+  bukan "di kamarmu" dan "kulitmu".
+- **L — Laugh:** ada belokan yang bikin senyum, bukan cuma sombong datar.
+- **V — Voice:** nyamuknya terdengar puas diri, meremehkan, menang.
 
-## Pemenang
+| # | Karakter | O | S | L | V | Total | Baris |
+|---|---:|---:|---:|---:|---:|---:|---|
+| 1 | 88 | 4 | 4 | 4 | 4 | 16 | 3 a.m., behind your bedroom door: I bit the one ankle outside the blanket. Room service. |
+| 2 | 92 | 4 | 5 | 4 | 4 | 17 | 3:03 a.m. by your bedroom fan, I bit your left earlobe and left before the slap got dressed. |
+| 3 | 91 | 3 | 4 | 4 | 5 | 16 | At 3 a.m. under your bedroom sheet, I bit your big toe. Five-star hotel, terrible security. |
+| 4 | 89 | 4 | 4 | 4 | 4 | 16 | 3 a.m., top of your bedroom pillow: I bit your eyelid. Wake up, breakfast is complaining. |
+| 5 | 92 | 4 | 5 | 5 | 4 | 18 | 3:07 a.m. inside your bedroom curtain, I bit your knuckle. Nice try, the slap hit your face. |
+| 6 | 86 | 5 | 4 | 4 | 5 | 18 | 3 a.m. on your bedroom windowsill, I bit your wrist: panic, cheap lotion, bold finish. |
+| 7 | 90 | 3 | 4 | 4 | 4 | 15 | 3 a.m., your bedroom ceiling corner: I bit your ankle, then watched you fight the blanket. |
+| 8 | 92 | 4 | 4 | 3 | 5 | 16 | At 3 a.m. beside your bedroom lamp, I bit your cheek. Autograph delivered, no photos please. |
+| 9 | 92 | 4 | 4 | 5 | 4 | 17 | 3 a.m. under the bedroom blanket, I bit your knee. You kicked your partner. I accept thanks. |
+| 10 | 92 | 5 | 5 | 4 | 4 | 18 | 3:12 a.m. on your bedroom headboard, I bit your forehead. The slap applauded your own skull. |
+| 11 | 87 | 4 | 5 | 3 | 5 | 17 | 3 a.m., behind your bedroom mirror, I bit your elbow crease. Exclusive access, darling. |
+| 12 | 81 | 3 | 4 | 3 | 4 | 14 | 3 a.m. in your bedroom closet doorway, I bit your calf. Fashion week could never. |
+| 13 | 87 | 4 | 4 | 3 | 4 | 15 | At 3 a.m. above your bedroom rug, I bit your heel. Cinderella wishes she had my timing. |
+| 14 | 85 | 4 | 4 | 3 | 4 | 15 | 3 a.m. by your bedroom charger, I bit your thumb. Even your phone could not warn you. |
+| 15 | 95 | 5 | 5 | 4 | 4 | 18 | 3:03 a.m. on your bedroom pillowcase, I bit your nostril edge. Front-row seat, awful acoustics. |
+| 16 | 90 | 4 | 5 | 4 | 4 | 17 | 3 a.m. inside your bedroom lampshade, I bit your shoulder blade. Room service, extra itch. |
+| 17 | 85 | 4 | 4 | 4 | 5 | 17 | 3 a.m., your bedroom door crack: I bit the toe you left out. Rent is due, sweetheart. |
+| 18 | 88 | 4 | 5 | 3 | 5 | 17 | At 3 a.m. under your bedroom duvet, I bit your inner ankle. VIP lounge, no cover charge. |
+| 19 | 93 | 4 | 4 | 4 | 5 | 17 | 3 a.m. on your bedroom bedpost, I bit your ear. I whispered nothing. The buzz was the review. |
+| 20 | 91 | 4 | 5 | 4 | 5 | 18 | 3:21 a.m. beside your bedroom laundry basket, I bit your wrist. Vintage sweat, bold finish. |
+| 21 | 87 | 3 | 4 | 4 | 4 | 15 | 3 a.m. behind your bedroom curtain, I bit your chin. You slapped yourself awake for me. |
+| 22 | 95 | 3 | 4 | 4 | 5 | 16 | 3 a.m. in the bedroom doorway, I bit your exposed foot. One star for security, five for buffet. |
+| 23 | 90 | 5 | 5 | 4 | 4 | 18 | At 3 a.m. on your bedroom sheet, I bit your belly button rim. Chef's kiss, literally mine. |
+| 24 | 92 | 3 | 4 | 4 | 4 | 15 | 3 a.m. above your bedroom pillow, I bit your eyelid. Alarm clock with wings, you're welcome. |
+| 25 | 90 | 4 | 5 | 3 | 5 | 17 | 3:09 a.m. by your bedroom window latch, I bit your finger joint. Locked door, open buffet. |
+| 26 | 90 | 5 | 5 | 5 | 5 | 20 | 3:04 a.m. under your bedroom blanket, I bit your left shin. You blamed the cat. I let you. |
+| 27 | 89 | 4 | 4 | 4 | 5 | 17 | 3 a.m., corner of your bedroom ceiling: I bit your neck. Dracula outsourced. I delivered. |
+| 28 | 94 | 5 | 5 | 4 | 4 | 18 | At 3 a.m. beside your bedroom nightstand, I bit your forearm. The water glass watched. Coward. |
+| 29 | 84 | 4 | 5 | 4 | 4 | 17 | 3 a.m. on your bedroom mattress seam, I bit your hip. Five stars, would haunt again. |
+| 30 | 94 | 4 | 5 | 4 | 5 | 18 | 3:17 a.m. inside your bedroom pillow fort, I bit your earlobe. Fortress breached. Sleep tight. |
 
-Kandidat 1, total 24:
+## Pemenang: #26, total 20/20, 90 karakter
 
-> Your fan died at 3:14 a.m., so from the curtain I bit your left ankle. Thanks for that.
+> 3:04 a.m. under your bedroom blanket, I bit your left shin. You blamed the cat. I let you.
 
-Alasan menang: kipas yang mati memberi sebab khusus malam ini, bukan
-template nyamuk menemukan manusia. Tiga unsur wajib terbaca eksplisit dalam
-satu tarikan napas. Waktu `3:14 a.m.`, tempat di kamar `the curtain`, spot
-gigitan `your left ankle` dengan kata kerja `bit`. Penutup
-`Thanks for that.` membalikkan kipas mati jadi bantuan korban ke nyamuk,
-jadi voice-nya smug tanpa perlu penjelasan tambahan.
+Tiga unsur eksplisit: waktu **3:04 a.m.**, tempat di kamar **under your
+bedroom blanket**, spot gigitan **your left shin**. Belokannya yang
+mengangkat baris ini: korbannya menyalahkan kucing, dan nyamuknya membiarkan
+itu terjadi. Itu sombong yang tenang, bukan teriak-teriak, dan gambarannya
+langsung kebayang karena hampir semua orang pernah menuduh hewan peliharaan
+atas gatal jam 3 pagi.
